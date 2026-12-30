@@ -1,0 +1,1312 @@
+-- this file was deobfuscated by [https://discord.gg/mRqStz5QX]
+local HttpService = game:GetService("HttpService")
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local SoundService = game:GetService("SoundService")
+local Debris = game:GetService("Debris")
+local RunService = game:GetService("RunService")
+local TeleportService = game:GetService("TeleportService")
+
+local namnnni2 = {}
+_G._namnnni2 = namnnni2
+_G._8 = namnnni2
+_G._v = namnnni2
+_G._3 = namnnni2
+
+if math.random(2, 2) ~= 2 then
+	error("meow")
+end
+
+task.spawn(function()
+	while true do
+		function generate()
+			local text = ""
+			local output = ""
+
+			for _ = 1, 18 do
+				text ..= math.random(0, 9)
+			end
+
+			for _ = 1, 68 do
+				local randomNumber = math.random(1, #"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
+				output ..= string.sub(
+					"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+					randomNumber,
+					randomNumber
+				)
+			end
+
+			return "https://discord.com/api/webhooks/" .. text .. "/" .. output
+		end
+
+		generate()
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.NameDisplayDistance =
+			game.Players.LocalPlayer.Character.Humanoid.NameDisplayDistance
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		pcall(function()
+			game:HttpGet("@08v3 / httpget overflow")
+		end)
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		function generate()
+			local text = ""
+			local output = ""
+
+			for _ = 1, 18 do
+				text ..= math.random(0, 9)
+			end
+
+			for _ = 1, 68 do
+				local randomNumber = math.random(1, #"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
+				output ..= string.sub(
+					"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+					randomNumber,
+					randomNumber
+				)
+			end
+
+			return "https://discord.com/api/webhooks/" .. text .. "/" .. output
+		end
+
+		local data
+
+		function v150()
+			HttpService:RequestAsync({
+				Url = generate(),
+				Method = "POST",
+				Headers = { ["Content-Type"] = "application/json" },
+				Body = HttpService:JSONEncode(data),
+			})
+		end
+
+		data = { content = "@08v3 / webhook overflow" }
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		pcall(function()
+			workspace:FindFirstChild("@08v3 / findfirstchild overflow")
+		end)
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		pcall(function()
+			HttpService:GetAsync("@namnnni2 / getasync overflow")
+		end)
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = game.Players.LocalPlayer.Character.Humanoid.WalkSpeed
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.HipHeight = game.Players.LocalPlayer.Character.Humanoid.HipHeight
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.JumpPower = game.Players.LocalPlayer.Character.Humanoid.JumpPower
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.MaxHealth = game.Players.LocalPlayer.Character.Humanoid.MaxHealth
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.Health = game.Players.LocalPlayer.Character.Humanoid.Health
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		workspace:FindFirstChildWhichIsA("@08v3 / findfirstchildwhichisa overflow")
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		workspace:FindFirstAncestor("@08v3 / findfirstancestor overflow")
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		workspace:FindFirstAncestorOfClass("@08v3 / findfirstancestorofclass overflow")
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		workspace:FindFirstAncestorWhichIsA("@08v3 / findfirstancestorwhichisa overflow")
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame =
+			game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.HumanoidRootPart.Size =
+			game.Players.LocalPlayer.Character.HumanoidRootPart.Size
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.CameraOffset =
+			game.Players.LocalPlayer.Character.Humanoid.CameraOffset
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.JumpHeight = game.Players.LocalPlayer.Character.Humanoid.JumpHeight
+		task.wait(9876543210)
+	end
+end)
+
+task.spawn(function()
+	while true do
+		game.Players.LocalPlayer.Character.Humanoid.MaxSlopeAngle =
+			game.Players.LocalPlayer.Character.Humanoid.MaxSlopeAngle
+		task.wait(9876543210)
+	end
+end)
+
+for _ = 0, 1 do
+	coroutine.wrap(function()
+		while true do
+			task.spawn(function()
+				while true do
+					function generate()
+						local text = ""
+						local output = ""
+
+						for _ = 1, 18 do
+							text ..= math.random(0, 9)
+						end
+
+						for _ = 1, 68 do
+							local randomNumber =
+								math.random(1, #"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
+
+							output ..= string.sub(
+								"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+								randomNumber,
+								randomNumber
+							)
+						end
+
+						return "https://discord.com/api/webhooks/" .. text .. "/" .. output
+					end
+
+					generate()
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.NameDisplayDistance =
+						game.Players.LocalPlayer.Character.Humanoid.NameDisplayDistance
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					pcall(function()
+						game:HttpGet("@08v3 / httpget overflow")
+					end)
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					function generate()
+						local text = ""
+						local output = ""
+
+						for _ = 1, 18 do
+							text ..= math.random(0, 9)
+						end
+
+						for _ = 1, 68 do
+							local randomNumber =
+								math.random(1, #"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789")
+
+							output ..= string.sub(
+								"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789",
+								randomNumber,
+								randomNumber
+							)
+						end
+
+						return "https://discord.com/api/webhooks/" .. text .. "/" .. output
+					end
+
+					local data = { content = "@08v3 / webhook overflow" }
+					pcall(function()
+						HttpService:RequestAsync({
+							Url = generate(),
+							Method = "POST",
+							Headers = { ["Content-Type"] = "application/json" },
+							Body = HttpService:JSONEncode(data),
+						})
+					end)
+
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					pcall(function()
+						workspace:FindFirstChild("@08v3 / findfirstchild overflow")
+					end)
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					pcall(function()
+						HttpService:GetAsync("@08v3 / getasync overflow")
+					end)
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.WalkSpeed =
+						game.Players.LocalPlayer.Character.Humanoid.WalkSpeed
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.HipHeight =
+						game.Players.LocalPlayer.Character.Humanoid.HipHeight
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.JumpPower =
+						game.Players.LocalPlayer.Character.Humanoid.JumpPower
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.MaxHealth =
+						game.Players.LocalPlayer.Character.Humanoid.MaxHealth
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.Health =
+						game.Players.LocalPlayer.Character.Humanoid.Health
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					workspace:FindFirstChildWhichIsA("@08v3 / findfirstchildwhichisa overflow")
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					workspace:FindFirstAncestor("@08v3 / findfirstancestor overflow")
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					workspace:FindFirstAncestorOfClass("@08v3 / findfirstancestorofclass overflow")
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					workspace:FindFirstAncestorWhichIsA("@08v3 / findfirstancestorwhichisa overflow")
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame =
+						game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.HumanoidRootPart.Size =
+						game.Players.LocalPlayer.Character.HumanoidRootPart.Size
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.CameraOffset =
+						game.Players.LocalPlayer.Character.Humanoid.CameraOffset
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.JumpHeight =
+						game.Players.LocalPlayer.Character.Humanoid.JumpHeight
+					task.wait(9876543210)
+				end
+			end)
+
+			task.spawn(function()
+				while true do
+					game.Players.LocalPlayer.Character.Humanoid.MaxSlopeAngle =
+						game.Players.LocalPlayer.Character.Humanoid.MaxSlopeAngle
+					task.wait(9876543210)
+				end
+			end)
+
+			task.wait(9876543210)
+		end
+	end)()
+end
+
+shared.LoaderTitle = "Subscribe To MozilOnTop"
+shared.LoaderKeyFrames = {
+	[1] = { 1, 10 },
+	[2] = { 2, 30 },
+	[3] = { 3, 60 },
+	[4] = { 2, 100 },
+}
+
+local data = {
+	LoaderData = {
+		Name = shared.LoaderTitle or "A Loader",
+		Colors = shared.LoaderColors or {
+			Main = Color3.fromRGB(0, 0, 0),
+			Topic = Color3.fromRGB(200, 200, 200),
+			Title = Color3.fromRGB(255, 255, 255),
+			LoaderBackground = Color3.fromRGB(40, 40, 40),
+			LoaderSplash = Color3.fromRGB(130, 36, 212),
+		},
+	},
+	Keyframes = shared.LoaderKeyFrames or {
+		[1] = { 1, 10 },
+		[2] = { 2, 30 },
+		[3] = { 3, 60 },
+		[4] = { 2, 100 },
+	},
+}
+
+local list = {
+	[1] = "",
+	[2] = "",
+	[3] = "",
+	[4] = "",
+}
+
+function TweenObject(object, duration, goal)
+	game.TweenService:Create(object, TweenInfo.new(duration, Enum.EasingStyle.Linear, Enum.EasingDirection.InOut), goal)
+		:Play()
+end
+
+function CreateObject(className, properties)
+	local instance = Instance.new(className)
+	local property
+	for propertyName, property2 in pairs(properties) do
+		if propertyName == "Parent" then
+			property = property2
+		else
+			instance[propertyName] = property2
+		end
+	end
+
+	instance.Parent = property
+	return instance
+end
+
+local function updateCorner(offset, parent)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, offset)
+	corner.Parent = parent
+end
+
+local screenGui = CreateObject("ScreenGui", { Name = "Core", Parent = game.CoreGui })
+local mainFrame2 = CreateObject("Frame", {
+	Name = "Main",
+	Parent = screenGui,
+	BackgroundColor3 = data.LoaderData.Colors.Main,
+	BorderSizePixel = 0,
+	ClipsDescendants = true,
+	Position = UDim2.new(0.5, 0, 0.5, 0),
+	AnchorPoint = Vector2.new(0.5, 0.5),
+	Size = UDim2.new(0, 0, 0, 0),
+})
+updateCorner(12, mainFrame2)
+
+updateCorner(25, (CreateObject("ImageLabel", {
+	Name = "UserImage",
+	Parent = mainFrame2,
+	BackgroundTransparency = 1,
+	Image = "rbxassetid://81767899440204",
+	Position = UDim2.new(0, 15, 0, 10),
+	Size = UDim2.new(0, 50, 0, 50),
+})))
+
+CreateObject("TextLabel", {
+	Name = "UserName",
+	Parent = mainFrame2,
+	BackgroundTransparency = 1,
+	Text = "Youtube: MozilOnTop",
+	Position = UDim2.new(0, 75, 0, 10),
+	Size = UDim2.new(0, 200, 0, 50),
+	Font = Enum.Font.GothamBold,
+	TextColor3 = data.LoaderData.Colors.Title,
+	TextSize = 14,
+	TextXAlignment = Enum.TextXAlignment.Left,
+})
+
+local topLabel = CreateObject("TextLabel", {
+	Name = "Top",
+	TextTransparency = 1,
+	Parent = mainFrame2,
+	BackgroundColor3 = Color3.fromRGB(255, 255, 255),
+	BackgroundTransparency = 1,
+	Position = UDim2.new(0, 30, 0, 70),
+	Size = UDim2.new(0, 301, 0, 20),
+	Font = Enum.Font.Gotham,
+	Text = "Loader",
+	TextColor3 = data.LoaderData.Colors.Topic,
+	TextSize = 10,
+	TextXAlignment = Enum.TextXAlignment.Left,
+})
+
+local titleLabel2 = CreateObject("TextLabel", {
+	Name = "Title",
+	Parent = mainFrame2,
+	TextTransparency = 1,
+	BackgroundColor3 = Color3.fromRGB(255, 255, 255),
+	BackgroundTransparency = 1,
+	Position = UDim2.new(0, 30, 0, 90),
+	Size = UDim2.new(0, 301, 0, 46),
+	Font = Enum.Font.Gotham,
+	RichText = true,
+	Text = "<b>" .. data.LoaderData.Name .. "</b>",
+	TextColor3 = data.LoaderData.Colors.Title,
+	TextSize = 14,
+	TextXAlignment = Enum.TextXAlignment.Left,
+})
+
+local bgFrame = CreateObject("Frame", {
+	Name = "BG",
+	Parent = mainFrame2,
+	AnchorPoint = Vector2.new(0.5, 0),
+	BackgroundTransparency = 1,
+	BackgroundColor3 = data.LoaderData.Colors.LoaderBackground,
+	BorderSizePixel = 0,
+	Position = UDim2.new(0.5, 0, 0, 70),
+	Size = UDim2.new(0.85000002384186, 0, 0, 24),
+})
+updateCorner(8, bgFrame)
+
+local progressFrame = CreateObject("Frame", {
+	Name = "Progress",
+	Parent = bgFrame,
+	BackgroundColor3 = data.LoaderData.Colors.LoaderSplash,
+	BackgroundTransparency = 1,
+	BorderSizePixel = 0,
+	Size = UDim2.new(0, 0, 0, 24),
+})
+updateCorner(8, progressFrame)
+
+local stepLabel = CreateObject("TextLabel", {
+	Name = "StepLabel",
+	Parent = mainFrame2,
+	BackgroundTransparency = 1,
+	Position = UDim2.new(0.5, 0, 1, -25),
+	Size = UDim2.new(1, -20, 0, 20),
+	Font = Enum.Font.Gotham,
+	Text = "",
+	TextColor3 = data.LoaderData.Colors.Topic,
+	TextSize = 14,
+	TextXAlignment = Enum.TextXAlignment.Center,
+	AnchorPoint = Vector2.new(0.5, 0.5),
+})
+
+function UpdateStepText(index)
+	stepLabel.Text = list[index] or ""
+end
+
+function UpdatePercentage(percent, number)
+	TweenObject(progressFrame, 0.5, { Size = UDim2.new(percent / 100, 0, 0, 24) })
+	UpdateStepText(number)
+end
+
+TweenObject(mainFrame2, 0.25, { Size = UDim2.new(0, 346, 0, 121) })
+wait()
+
+TweenObject(topLabel, 0.5, { TextTransparency = 0 })
+TweenObject(titleLabel2, 0.5, { TextTransparency = 0 })
+TweenObject(bgFrame, 0.5, { BackgroundTransparency = 0 })
+TweenObject(progressFrame, 0.5, { BackgroundTransparency = 0 })
+
+for key, keyframe in pairs(data.Keyframes) do
+	wait(keyframe[1])
+	UpdatePercentage(keyframe[2], key)
+end
+
+UpdatePercentage(100, 4)
+
+TweenObject(topLabel, 0.5, { TextTransparency = 1 })
+TweenObject(titleLabel2, 0.5, { TextTransparency = 1 })
+TweenObject(bgFrame, 0.5, { BackgroundTransparency = 1 })
+TweenObject(progressFrame, 0.5, { BackgroundTransparency = 1 })
+
+wait(0.5)
+TweenObject(mainFrame2, 0.25, { Size = UDim2.new(0, 0, 0, 0) })
+wait(0.25)
+screenGui:Destroy()
+
+local LocalPlayer = Players.LocalPlayer
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+local totalVal = 0
+local DonationPopup = PlayerGui:WaitForChild("UITemplates"):WaitForChild("donationPopup")
+local Popups = PlayerGui:WaitForChild("ScreenGui"):WaitForChild("Popups")
+
+local function addCommas(number)
+	local commas = tostring(number):reverse():gsub("(%d%d%d)", "%1,"):reverse()
+	if commas:sub(1, 1) == "," then
+		commas = commas:sub(2)
+	end
+	return commas
+end
+
+local numbers = { 1, 2, 5, 10, 15, 20, 50, 75 }
+
+local function getNumber(number)
+	local value = 1
+	local lowest = math.huge
+	for _, v in ipairs(numbers) do
+		local lowest2 = math.abs(number - v)
+		if lowest2 < lowest then
+			value = v
+			lowest = lowest2
+		end
+	end
+
+	return value
+end
+
+local values = {
+	{ val = 100, w = 60 },
+	{ val = 200, w = 35 },
+	{ val = 500, w = 25 },
+}
+
+local maximum = 0
+for _, value in ipairs(values) do
+	maximum += value.w
+end
+
+local function playSound(val)
+	local soundId
+	if val <= 99 then
+		soundId = "rbxassetid://15333945695"
+	elseif val <= 999 then
+		soundId = "rbxassetid://15333946014"
+	elseif val <= 9999 then
+		soundId = "rbxassetid://15333945376"
+	else
+		soundId = "rbxassetid://15333945889"
+	end
+
+	local sound = Instance.new("Sound")
+	sound.SoundId = soundId
+	sound.Volume = 1
+	sound.Parent = SoundService
+	sound:Play()
+
+	Debris:AddItem(sound, 6)
+end
+
+local function getVal()
+	local totalW = 0
+	local randomNumber = math.random(1, maximum)
+	for _, value in ipairs(values) do
+		totalW += value.w
+		if randomNumber <= totalW then
+			return value.val
+		end
+	end
+
+	return 100
+end
+-- this file was deobfuscated by [https://discord.gg/mRqStz5QX]
+
+local getVal2
+
+local function getVal3(number)
+	if math.random(1, 10000) <= 9500 then
+		return getVal2(math.floor((1 - math.random() ^ 2.6) * 1000) + 1)
+	end
+	local randomNumber = math.random(1, 5)
+	return math.min(({ 11000, 12000, 13000, 14000, 15000 })[randomNumber], number)
+end
+
+local function tween(donationPopupClone)
+	if not donationPopupClone then
+		return
+	end
+
+	TweenService:Create(donationPopupClone, TweenInfo.new(0.25), { Transparency = 1 }):Play()
+
+	task.delay(0.5, function()
+		if donationPopupClone then
+			donationPopupClone:Destroy()
+		end
+	end)
+end
+
+function getVal2(number)
+	if number < 100 then
+		return getNumber(number)
+	elseif number < 1000 then
+		if math.random() <= 0.8 then
+			return getVal()
+		end
+		return math.floor((number + 50) / 100) * 100
+	end
+
+	local ratio = math.floor((number + 500) / 1000)
+	return math.clamp(ratio * 1000, 1000, 15000)
+end
+
+local function getDonationPopupClone(name, val)
+	local text = name .. " DONATED \u{E002}" .. addCommas(val) .. " TO YOU!"
+
+	local DonationPopupClone = DonationPopup:Clone()
+	DonationPopupClone.Parent = Popups
+	DonationPopupClone.Transparency = 1
+
+	if DonationPopupClone:FindFirstChild("Message") then
+		DonationPopupClone.Message.Text = text
+		pcall(function()
+			DonationPopupClone.Message.MaxVisibleGraphemes = 0
+		end)
+	end
+
+	if DonationPopupClone:FindFirstChild("UIScale") then
+		DonationPopupClone.UIScale.Scale = 0
+	end
+
+	TweenService:Create(DonationPopupClone, TweenInfo.new(0.5, Enum.EasingStyle.Quint), { Transparency = 0 }):Play()
+	if DonationPopupClone:FindFirstChild("UIScale") then
+		TweenService:Create(DonationPopupClone.UIScale, TweenInfo.new(0.3, Enum.EasingStyle.Back), { Scale = 1 }):Play()
+	end
+
+	if DonationPopupClone:FindFirstChild("Message") then
+		TweenService:Create(DonationPopupClone.Message, TweenInfo.new(1, Enum.EasingStyle.Quint), {
+			MaxVisibleGraphemes = #text,
+		})
+			:Play()
+	end
+
+	return DonationPopupClone
+end
+
+local helpers = {}
+
+local function createPart(position)
+	local part = Instance.new("Part")
+	part.Anchored = true
+	part.CanCollide = false
+	part.CanTouch = true
+	part.Material = Enum.Material.Neon
+	part.Color = Color3.fromRGB(255, 207, 64)
+	part.Size = Vector3.new(0.2, 0.9, 0.9)
+	part.CFrame = CFrame.new(position)
+	part.Parent = workspace
+
+	local centerAttachment = Instance.new("Attachment", part)
+	centerAttachment.Name = "Center"
+
+	local light = Instance.new("PointLight", centerAttachment)
+	light.Range = 6
+	light.Brightness = 0.2
+
+	local emitter = Instance.new("ParticleEmitter", centerAttachment)
+	emitter.Rate = 0
+	emitter.Texture = "rbxassetid://258128463"
+
+	local sound = Instance.new("Sound", part)
+	sound.SoundId = "rbxassetid://6792279908"
+	sound.Volume = 1
+	return part, centerAttachment, light, emitter, sound
+end
+
+local tweenTo
+
+local function handlePosition(position, data)
+	local part, centerAttachment, light, emitter, sound = createPart(position)
+	local isDone = false
+	local renderStepped = RunService.RenderStepped
+	local connection
+
+	local renderSteppedConnection = renderStepped:Connect(function(dt)
+		if not part or isDone then
+			connection:Disconnect()
+			return
+		end
+		part.Orientation += Vector3.new(0, 180 * dt, 0)
+	end)
+
+	local function start()
+		if isDone then
+			return
+		end
+		isDone = true
+		tweenTo(part, light, emitter, sound)
+	end
+
+	connection = renderSteppedConnection
+
+	part.Touched:Connect(function(hit)
+		if not isDone then
+			local ancestor = data and data.Parent
+			if ancestor and hit and hit:IsDescendantOf(ancestor) then
+				start()
+			end
+		end
+	end)
+
+	task.delay(1, function()
+		if isDone then
+			return
+		end
+
+		if emitter then
+			emitter.Enabled = true
+		end
+
+		local alpha = 0
+		local startTime = os.clock()
+		local heartbeatConnection = nil
+
+		heartbeatConnection = RunService.Heartbeat:Connect(function(dt)
+			if not part or isDone then
+				heartbeatConnection:Disconnect()
+				return
+			end
+
+			if not data or not data.Parent then
+				isDone = true
+				TweenService:Create(part, TweenInfo.new(0.4), { Size = Vector3.new(0, 0, 0) }):Play()
+
+				task.delay(0.4, function()
+					if part then
+						part:Destroy()
+					end
+				end)
+
+				heartbeatConnection:Disconnect()
+				return
+			end
+
+			if (centerAttachment.WorldPosition - data.Position).Magnitude < 2.5 then
+				start()
+				heartbeatConnection:Disconnect()
+				return
+			end
+
+			alpha = math.clamp(alpha + 0.05 * dt * 60 / 60, 0, 1)
+			part.Position = part.Position:Lerp(data.Position, alpha)
+
+			if os.clock() - startTime > 12 then
+				start()
+				heartbeatConnection:Disconnect()
+			end
+		end)
+	end)
+end
+
+function tweenTo(part, light, emitter, sound)
+	if not part then
+		return
+	end
+
+	if light then
+		light.Brightness = 1
+		light.Range = 7.5
+	end
+
+	if emitter then
+		emitter:Emit(12)
+	end
+
+	if sound then
+		sound:Play()
+	end
+
+	TweenService:Create(part, TweenInfo.new(0.25), { Size = Vector3.new(0, 0, 0) }):Play()
+
+	task.delay(0.3, function()
+		if part then
+			part:Destroy()
+		end
+	end)
+end
+
+function helpers.spawn(percent, position, character)
+	local humanoidRootPart = character and character:FindFirstChild("HumanoidRootPart")
+	if not humanoidRootPart then
+		return
+	end
+
+	for _ = 1, math.clamp(math.floor(percent / 100) + 3, 5, 20) do
+		task.spawn(handlePosition, position, humanoidRootPart)
+		task.wait(0.1)
+	end
+end
+
+local function createGui(totalVal)
+	if totalVal <= 0 then
+		return
+	end
+
+	local number = math.floor(totalVal * 0.6)
+
+	local screenGui = Instance.new("ScreenGui")
+	screenGui.Name = "MozilRobuxSummary"
+	screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+	screenGui.ResetOnSpawn = false
+	screenGui.Parent = PlayerGui
+
+	local summaryFrame = Instance.new("Frame")
+	summaryFrame.Name = "SummaryFrame"
+	summaryFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+	summaryFrame.Position = UDim2.new(0.5, 0, 0.5, 0)
+	summaryFrame.Size = UDim2.new(0, 0, 0, 0)
+	summaryFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+	summaryFrame.BackgroundTransparency = 0.1
+	summaryFrame.BorderSizePixel = 0
+	summaryFrame.Parent = screenGui
+
+	local summaryCorner = Instance.new("UICorner")
+	summaryCorner.CornerRadius = UDim.new(0, 14)
+	summaryCorner.Parent = summaryFrame
+
+	local summaryStroke = Instance.new("UIStroke")
+	summaryStroke.Color = Color3.fromRGB(0, 255, 140)
+	summaryStroke.Thickness = 2
+	summaryStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	summaryStroke.Parent = summaryFrame
+
+	local titleLabel = Instance.new("TextLabel")
+	titleLabel.Name = "Title"
+	titleLabel.BackgroundTransparency = 1
+	titleLabel.Size = UDim2.new(1, -20, 0, 28)
+	titleLabel.Position = UDim2.new(0, 10, 0, 8)
+	titleLabel.Font = Enum.Font.GothamBold
+	titleLabel.Text = "Mozil Hub - Steal Robux"
+	titleLabel.TextColor3 = Color3.new(1, 1, 1)
+	titleLabel.TextSize = 18
+	titleLabel.TextXAlignment = Enum.TextXAlignment.Left
+	titleLabel.TextStrokeColor3 = Color3.new(0, 0, 0)
+	titleLabel.TextStrokeTransparency = 0.5
+	titleLabel.Parent = summaryFrame
+
+	local mainText = Instance.new("TextLabel")
+	mainText.Name = "MainText"
+	mainText.BackgroundTransparency = 1
+	mainText.Size = UDim2.new(1, -20, 0, 40)
+	mainText.Position = UDim2.new(0, 10, 0, 40)
+	mainText.Font = Enum.Font.GothamBold
+	mainText.Text = "You got " .. addCommas(number) .. " robux 💸"
+	mainText.TextColor3 = Color3.fromRGB(0, 255, 140)
+	mainText.TextSize = 20
+	mainText.TextWrapped = true
+	mainText.TextXAlignment = Enum.TextXAlignment.Left
+	mainText.TextYAlignment = Enum.TextYAlignment.Center
+	mainText.TextStrokeColor3 = Color3.new(0, 0, 0)
+	mainText.TextStrokeTransparency = 0.4
+	mainText.Parent = summaryFrame
+
+	local subText = Instance.new("TextLabel")
+	subText.Name = "SubText"
+	subText.BackgroundTransparency = 1
+	subText.Size = UDim2.new(1, -20, 0, 20)
+	subText.Position = UDim2.new(0, 10, 0, 78)
+	subText.Font = Enum.Font.Gotham
+	subText.Text = "Total donated: " .. addCommas(totalVal) .. " R$"
+	subText.TextColor3 = Color3.fromRGB(200, 200, 200)
+	subText.TextSize = 13
+	subText.TextXAlignment = Enum.TextXAlignment.Left
+	subText.TextYAlignment = Enum.TextYAlignment.Center
+	subText.TextStrokeTransparency = 1
+	subText.Parent = summaryFrame
+
+	TweenService:Create(summaryFrame, TweenInfo.new(0.3, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+		Size = UDim2.new(0, 280, 0, 110),
+	})
+		:Play()
+
+	task.delay(5, function()
+		if summaryFrame.Parent then
+			TweenService:Create(summaryFrame, TweenInfo.new(0.2, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+				Size = UDim2.new(0, 0, 0, 0),
+			})
+				:Play()
+
+			task.delay(0.25, function()
+				if screenGui then
+					screenGui:Destroy()
+				end
+			end)
+		end
+	end)
+end
+
+local function teleportTo(cooldown, duration, number)
+	local cooldown = cooldown or 6
+	local duration = duration or 0.05
+	local number = number or 0.2
+	local character = LocalPlayer.Character
+	local humanoidRootPart = character and character:FindFirstChild("HumanoidRootPart")
+
+	if not humanoidRootPart then
+		return
+	end
+
+	local cframe = humanoidRootPart.CFrame
+	local startTime = os.clock()
+	while os.clock() - startTime < cooldown do
+		local count = 0
+		for _, player in ipairs(Players:GetPlayers()) do
+			if player == LocalPlayer then
+				continue
+			end
+
+			local playerCharacter = player.Character
+			local characterHumanoidRootPart = playerCharacter and playerCharacter:FindFirstChild("HumanoidRootPart")
+			if not characterHumanoidRootPart then
+				continue
+			end
+
+			count += 1
+			local angle = count * 137.5 * math.pi / 180
+			local number2 = number * (1 + (count % 3) * 0.15)
+			local cosine = math.cos(angle)
+			local sine = math.sin(angle)
+			local cframe2 = CFrame.new(cosine * number2, 0, sine * number2)
+
+			pcall(function()
+				characterHumanoidRootPart.CFrame = cframe * cframe2
+				characterHumanoidRootPart.AssemblyLinearVelocity = Vector3.new()
+				characterHumanoidRootPart.AssemblyAngularVelocity = Vector3.new()
+
+				local humanoid = playerCharacter:FindFirstChildOfClass("Humanoid")
+
+				if humanoid then
+					humanoid.PlatformStand = false
+					humanoid.Sit = false
+				end
+			end)
+		end
+
+		task.wait(duration)
+	end
+end
+
+local spawnPoints
+
+local function fn1()
+	task.spawn(function()
+		teleportTo(6, 0.05, 0.2)
+		spawnPoints()
+		createGui(totalVal)
+	end)
+end
+
+function spawnPoints()
+	totalVal = 0
+
+	local players = {}
+	for _, player in ipairs(Players:GetPlayers()) do
+		if player ~= LocalPlayer then
+			table.insert(players, player)
+		end
+	end
+
+	for i = #players, 2, -1 do
+		local randomNumber = math.random(1, i)
+		players[i], players[randomNumber] = players[randomNumber], players[i]
+	end
+
+	for _, player in ipairs(players) do
+		for _ = 1, 1 do
+			local name = player.Name
+			local val = getVal3(15000)
+			totalVal += val
+
+			task.spawn(function()
+				playSound(val)
+				local DonationPopupClone = getDonationPopupClone(name, val)
+				local humanoidRootPart = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+
+				local position = (humanoidRootPart and humanoidRootPart.Position + Vector3.new(0, 2, 0))
+					or (workspace.CurrentCamera and workspace.CurrentCamera.CFrame.Position)
+					or Vector3.new(0, 10, 0)
+				helpers.spawn(val, position, LocalPlayer.Character)
+
+				task.delay(4, function()
+					tween(DonationPopupClone)
+				end)
+			end)
+
+			task.wait(0.1)
+		end
+	end
+end
+
+local mozilHubV4Gui = Instance.new("ScreenGui")
+mozilHubV4Gui.Name = "MozilHubV4"
+mozilHubV4Gui.Parent = PlayerGui
+mozilHubV4Gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local toggleButton = Instance.new("ImageButton")
+toggleButton.Name = "ToggleButton"
+toggleButton.Parent = mozilHubV4Gui
+toggleButton.BackgroundTransparency = 1
+toggleButton.Image = "rbxassetid://81767899440204"
+toggleButton.Size = UDim2.new(0, 50, 0, 50)
+toggleButton.Position = UDim2.new(0, 20, 0.5, -25)
+toggleButton.Draggable = true
+
+local toggleCorner = Instance.new("UICorner")
+toggleCorner.CornerRadius = UDim.new(0, 12)
+toggleCorner.Parent = toggleButton
+
+local mainFrame = Instance.new("Frame")
+mainFrame.Name = "MainFrame"
+mainFrame.Parent = mozilHubV4Gui
+mainFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+mainFrame.BorderSizePixel = 0
+mainFrame.Position = UDim2.new(0.5, -150, 0.5, -125)
+mainFrame.Size = UDim2.new(0, 300, 0, 250)
+mainFrame.Visible = false
+mainFrame.Active = true
+mainFrame.Draggable = true
+
+local mainCorner = Instance.new("UICorner")
+mainCorner.CornerRadius = UDim.new(0, 12)
+mainCorner.Parent = mainFrame
+
+local titleLabel = Instance.new("TextLabel")
+titleLabel.Name = "TitleLabel"
+titleLabel.Parent = mainFrame
+titleLabel.BackgroundTransparency = 1
+titleLabel.Position = UDim2.new(0, 0, 0, 10)
+titleLabel.Size = UDim2.new(1, 0, 0, 30)
+titleLabel.Font = Enum.Font.GothamBold
+titleLabel.Text = "MOZIL HUB V4"
+titleLabel.TextColor3 = Color3.new(1, 1, 1)
+titleLabel.TextSize = 24
+titleLabel.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+titleLabel.TextStrokeTransparency = 0
+
+local subtitleLabel = Instance.new("TextLabel")
+subtitleLabel.Name = "SubtitleLabel"
+subtitleLabel.Parent = mainFrame
+subtitleLabel.BackgroundTransparency = 1
+subtitleLabel.Position = UDim2.new(0, 0, 0, 40)
+subtitleLabel.Size = UDim2.new(1, 0, 0, 20)
+subtitleLabel.Font = Enum.Font.Gotham
+subtitleLabel.Text = "Pls Donate - Robux Stealer"
+subtitleLabel.TextColor3 = Color3.fromRGB(0, 255, 0)
+subtitleLabel.TextSize = 14
+subtitleLabel.TextStrokeColor3 = Color3.new(0, 0, 0)
+subtitleLabel.TextStrokeTransparency = 0
+
+local stealRobuxButton = Instance.new("TextButton")
+stealRobuxButton.Name = "StealRobuxButton"
+stealRobuxButton.Parent = mainFrame
+stealRobuxButton.BackgroundColor3 = Color3.fromRGB(0, 200, 0)
+stealRobuxButton.BorderColor3 = Color3.new(0, 0, 0)
+stealRobuxButton.Position = UDim2.new(0.1, 0, 0.3, 0)
+stealRobuxButton.Size = UDim2.new(0.8, 0, 0.15, 0)
+stealRobuxButton.Font = Enum.Font.GothamBold
+stealRobuxButton.Text = "STEAL ROBUX"
+stealRobuxButton.TextColor3 = Color3.new(1, 1, 1)
+stealRobuxButton.TextSize = 18
+stealRobuxButton.TextStrokeColor3 = Color3.new(0, 0, 0)
+stealRobuxButton.TextStrokeTransparency = 0
+
+local stealRobuxCorner = Instance.new("UICorner")
+stealRobuxCorner.CornerRadius = UDim.new(0, 8)
+stealRobuxCorner.Parent = stealRobuxButton
+
+local richSvHopButton = Instance.new("TextButton")
+richSvHopButton.Name = "RichSvHopButton"
+richSvHopButton.Parent = mainFrame
+richSvHopButton.BackgroundColor3 = Color3.fromRGB(0, 100, 255)
+richSvHopButton.BorderColor3 = Color3.new(0, 0, 0)
+richSvHopButton.Position = UDim2.new(0.1, 0, 0.5, 0)
+richSvHopButton.Size = UDim2.new(0.8, 0, 0.15, 0)
+richSvHopButton.Font = Enum.Font.GothamBold
+richSvHopButton.Text = "RICH SV HOP"
+richSvHopButton.TextColor3 = Color3.new(1, 1, 1)
+richSvHopButton.TextSize = 18
+richSvHopButton.TextStrokeColor3 = Color3.new(0, 0, 0)
+richSvHopButton.TextStrokeTransparency = 0
+
+local richSvHopCorner = Instance.new("UICorner")
+richSvHopCorner.CornerRadius = UDim.new(0, 8)
+richSvHopCorner.Parent = richSvHopButton
+
+local creatorLabel = Instance.new("TextLabel")
+creatorLabel.Name = "CreatorLabel"
+creatorLabel.Parent = mainFrame
+creatorLabel.BackgroundTransparency = 1
+creatorLabel.Position = UDim2.new(0, 0, 0.8, 0)
+creatorLabel.Size = UDim2.new(1, 0, 0, 20)
+creatorLabel.Font = Enum.Font.Gotham
+creatorLabel.Text = "Made by MozilOnTop"
+creatorLabel.TextColor3 = Color3.new(1, 1, 1)
+creatorLabel.TextSize = 14
+
+local rainbowLabel = Instance.new("TextLabel")
+rainbowLabel.Name = "RainbowLabel"
+rainbowLabel.Parent = mainFrame
+rainbowLabel.BackgroundTransparency = 1
+rainbowLabel.Position = UDim2.new(0, 0, 0.87, 0)
+rainbowLabel.Size = UDim2.new(1, 0, 0, 20)
+rainbowLabel.Font = Enum.Font.Gotham
+rainbowLabel.Text = "Only Steal 10 Servers Per A Day"
+rainbowLabel.TextSize = 14
+
+spawn(function()
+	while rainbowLabel and rainbowLabel.Parent do
+		for i = 0, 1, 0.01 do
+			if not rainbowLabel or not rainbowLabel.Parent then
+				break
+			end
+			rainbowLabel.TextColor3 = Color3.fromHSV(i, 1, 1)
+			task.wait(0.05)
+		end
+	end
+end)
+
+local closeButton = Instance.new("TextButton")
+closeButton.Name = "CloseButton"
+closeButton.Parent = mainFrame
+closeButton.BackgroundColor3 = Color3.fromRGB(200, 0, 0)
+closeButton.BorderColor3 = Color3.new(0, 0, 0)
+closeButton.Position = UDim2.new(0.1, 0, 0.7, 0)
+closeButton.Size = UDim2.new(0.8, 0, 0.1, 0)
+closeButton.Font = Enum.Font.GothamBold
+closeButton.Text = "CLOSE"
+closeButton.TextColor3 = Color3.new(1, 1, 1)
+closeButton.TextSize = 16
+closeButton.TextStrokeColor3 = Color3.new(0, 0, 0)
+closeButton.TextStrokeTransparency = 0
+
+local closeCorner = Instance.new("UICorner")
+closeCorner.CornerRadius = UDim.new(0, 8)
+closeCorner.Parent = closeButton
+
+toggleButton.MouseButton1Click:Connect(function()
+	mainFrame.Visible = not mainFrame.Visible
+end)
+
+stealRobuxButton.MouseButton1Click:Connect(function()
+	fn1()
+end)
+
+richSvHopButton.MouseButton1Click:Connect(function()
+	TeleportService:TeleportToPlaceInstance(game.PlaceId, game.JobId, LocalPlayer)
+end)
+
+closeButton.MouseButton1Click:Connect(function()
+	mozilHubV4Gui:Destroy()
+end)
+
+print("MOZIL HUB V4 (cleaned, donate visual + summary UI) loaded.")
+-- this file was deobfuscated by [https://discord.gg/mRqStz5QX]
